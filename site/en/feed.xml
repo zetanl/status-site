@@ -7,27 +7,27 @@
 <atom:link href="https://status.zeta.nl/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Incidents and planned maintenance at ZETA</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 01:29:03 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:39:04 +0000</lastBuildDate>
 <ttl>5</ttl>
 <item>
 <title>Planned maintenance (1 Dec 2026 23:00 to 2 Dec 2026 01:00): Maintenance on the KPN telephony platform</title>
 <link>https://status.zeta.nl/en/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-71a88f058738d35066c721be8bbb35da-2026-12-01T22:00:00+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 01:29:03 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 01:39:04 +0000</pubDate>
 <description>When: 1 Dec 2026 23:00 to 2 Dec 2026 01:00. Affected: Fixed-line (VoIP), Phone contact with ZETA. You will probably not notice anything. A call may drop for a few minutes.</description>
 </item>
 <item>
 <title>Planned maintenance (2 Dec 2026 17:15 to 17:45): Maintenance on the KPN telephony platform</title>
 <link>https://status.zeta.nl/en/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-881a72e03b6c13d08b133f3a85e45ae3-2026-12-02T16:15:00+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 01:29:03 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 01:39:04 +0000</pubDate>
 <description>When: 2 Dec 2026 17:15 to 17:45. Affected: Fixed-line (VoIP), Phone contact with ZETA. You will probably not notice anything. A call may drop for a few minutes.</description>
 </item>
 <item>
 <title>Planned maintenance (2 Dec 2026 23:00 to 3 Dec 2026 03:00): Maintenance on the KPN telephony platform</title>
 <link>https://status.zeta.nl/en/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-86b185e187b8975066c721be8bbb3590-2026-12-02T22:00:00+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 01:29:03 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 01:39:04 +0000</pubDate>
 <description>When: 2 Dec 2026 23:00 to 3 Dec 2026 03:00. Affected: Fixed-line (VoIP), Phone contact with ZETA. You will probably not notice anything. A call may drop for a few minutes.</description>
 </item>
 </channel>

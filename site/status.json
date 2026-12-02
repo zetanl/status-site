@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-02T16:15:35+00:00",
-    "kop": "maint",
-    "groepen_ok": 10,
+    "gegenereerd_op": "2026-12-02T16:20:43+00:00",
+    "kop": "ok",
+    "groepen_ok": 12,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -88,13 +88,13 @@
                 "nl": "Vaste telefonie, mobiel en bellen via Microsoft Teams. Wij gebruiken hiervoor het netwerk van KPN.",
                 "en": "Fixed-line, mobile and calling via Microsoft Teams. We use the KPN network for this."
             },
-            "status": "maint",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "telefonie.vast",
                     "nl": "Vaste telefonie (VoIP)",
                     "en": "Fixed-line (VoIP)",
-                    "status": "maint",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -470,13 +470,13 @@
                 "nl": "Hoe u ons bereikt. Bij een storing kan het druk zijn aan de telefoon.",
                 "en": "How to reach us. During an outage the phone lines may be busy."
             },
-            "status": "maint",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "support.telefoon",
                     "nl": "Telefonisch contact met ZETA",
                     "en": "Phone contact with ZETA",
-                    "status": "maint",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -493,36 +493,7 @@
         }
     ],
     "balk_start": "2026-09-04",
-    "actief": [
-        {
-            "id": "kpn-881a72e03b6c13d08b133f3a85e45ae3",
-            "bron": "leverancier",
-            "soort": "onderhoud",
-            "niveau": "maint",
-            "fase": "gepland",
-            "titel": {
-                "nl": "Onderhoud aan het telefonieplatform van KPN",
-                "en": "Maintenance on the KPN telephony platform"
-            },
-            "merkt": {
-                "nl": "Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.",
-                "en": "You will probably not notice anything. A call may drop for a few minutes."
-            },
-            "doen": {
-                "nl": "U hoeft niets te doen.",
-                "en": "You do not need to do anything."
-            },
-            "onderdelen": [
-                "telefonie.vast",
-                "support.telefoon"
-            ],
-            "begint_op": "2026-12-02T16:15:00+00:00",
-            "eindigt_op": "2026-12-02T16:45:00+00:00",
-            "opgelost_op": null,
-            "volgende_update_op": null,
-            "updates": []
-        }
-    ],
+    "actief": [],
     "gepland": [
         {
             "id": "kpn-86b185e187b8975066c721be8bbb3590",
@@ -594,5 +565,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "e33e5777714562e1"
+    "inhoud": "d879a31458a6823d"
 }

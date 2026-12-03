@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-03T19:22:03+00:00",
+    "gegenereerd_op": "2026-12-03T19:26:03+00:00",
     "kop": "ok",
     "groepen_ok": 12,
     "groepen_totaal": 12,
@@ -447,13 +447,13 @@
                 "nl": "ZETA AI, de AI-diensten die wij zelf in Nederland draaien.",
                 "en": "ZETA AI, the AI services we run ourselves in the Netherlands."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "ai.zetaai",
                     "nl": "ZETA AI",
                     "en": "ZETA AI",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 }
             ],
@@ -537,5 +537,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "7ac9fc95dd0ae38f"
+    "inhoud": "b92cb468b878f445"
 }

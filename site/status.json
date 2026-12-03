@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-03T21:50:34+00:00",
+    "gegenereerd_op": "2026-12-03T22:01:03+00:00",
     "kop": "ok",
     "groepen_ok": 12,
     "groepen_totaal": 12,
@@ -494,36 +494,7 @@
     ],
     "balk_start": "2026-09-05",
     "actief": [],
-    "gepland": [
-        {
-            "id": "kpn-56cc06b897b0135006daf8ece053af10",
-            "bron": "leverancier",
-            "soort": "onderhoud",
-            "niveau": "maint",
-            "fase": "gepland",
-            "titel": {
-                "nl": "Onderhoud aan het telefonieplatform van KPN",
-                "en": "Maintenance on the KPN telephony platform"
-            },
-            "merkt": {
-                "nl": "Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.",
-                "en": "You will probably not notice anything. A call may drop for a few minutes."
-            },
-            "doen": {
-                "nl": "U hoeft niets te doen.",
-                "en": "You do not need to do anything."
-            },
-            "onderdelen": [
-                "telefonie.vast",
-                "support.telefoon"
-            ],
-            "begint_op": "2026-12-03T22:00:00+00:00",
-            "eindigt_op": "2026-12-03T22:59:00+00:00",
-            "opgelost_op": null,
-            "volgende_update_op": null,
-            "updates": []
-        }
-    ],
+    "gepland": [],
     "recent": [],
     "historie": [],
     "site": {
@@ -537,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "b92cb468b878f445"
+    "inhoud": "77dcef9f351bd91f"
 }

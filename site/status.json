@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-04T06:27:09+00:00",
-    "kop": "ok",
-    "groepen_ok": 12,
+    "gegenereerd_op": "2026-12-04T06:28:09+00:00",
+    "kop": "warn",
+    "groepen_ok": 11,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -176,7 +176,7 @@
                 "nl": "Deze diensten draaien bij Microsoft. Wij tonen wat Microsoft meldt en wat dat voor u betekent.",
                 "en": "These services run at Microsoft. We show what Microsoft reports and what it means for you."
             },
-            "status": "ok",
+            "status": "warn",
             "onderdelen": [
                 {
                     "id": "m365.outlook",
@@ -189,7 +189,7 @@
                     "id": "m365.teams",
                     "nl": "Teams",
                     "en": "Teams",
-                    "status": "none",
+                    "status": "warn",
                     "bron": "leverancier"
                 },
                 {
@@ -214,8 +214,8 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwooooooo",
-            "dagen_goed": 86,
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooow",
+            "dagen_goed": 85,
             "dagen_gemeten": 90
         },
         {
@@ -536,5 +536,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "f78ae0d8fe4d4072"
+    "inhoud": "d349f1a869fb4c05"
 }

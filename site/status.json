@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-04T22:25:30+00:00",
+    "gegenereerd_op": "2026-12-04T22:28:03+00:00",
     "kop": "part",
-    "groepen_ok": 10,
+    "groepen_ok": 9,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -132,13 +132,13 @@
                 "nl": "Zakelijke e-mail, e-mail bij uw website, e-mail versturen vanuit software en beveiligd mailen.",
                 "en": "Business email, email with your website, sending email from software and secure email."
             },
-            "status": "ok",
+            "status": "part",
             "onderdelen": [
                 {
                     "id": "email.zakelijk",
                     "nl": "Zakelijke e-mail",
                     "en": "Business email",
-                    "status": "ok",
+                    "status": "part",
                     "bron": "auto"
                 },
                 {
@@ -163,8 +163,8 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopoopppppppo",
-            "dagen_goed": 76,
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopoopppppppp",
+            "dagen_goed": 75,
             "dagen_gemeten": 90
         },
         {
@@ -536,5 +536,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "3a2b1e4dc432a20a"
+    "inhoud": "8f7a793ef80ccc34"
 }

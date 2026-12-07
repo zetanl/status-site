@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-07T05:14:03+00:00",
+    "gegenereerd_op": "2026-12-07T05:25:30+00:00",
     "kop": "part",
     "groepen_ok": 10,
     "groepen_totaal": 12,
@@ -14,27 +14,27 @@
                 "nl": "Inloggen bij ZETA, app.zeta.nl en de koppelingen voor resellers en software.",
                 "en": "Signing in to ZETA, app.zeta.nl and the integrations for resellers and software."
             },
-            "status": "ok",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "portaal.app",
                     "nl": "app.zeta.nl",
                     "en": "app.zeta.nl",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "portaal.inloggen",
                     "nl": "Inloggen (ZETA ID)",
                     "en": "Sign-in (ZETA ID)",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "portaal.api",
                     "nl": "API en koppelingen",
                     "en": "API and integrations",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 }
             ],
@@ -88,13 +88,13 @@
                 "nl": "Vaste telefonie, mobiel en bellen via Microsoft Teams. Wij gebruiken hiervoor het netwerk van KPN.",
                 "en": "Fixed-line, mobile and calling via Microsoft Teams. We use the KPN network for this."
             },
-            "status": "ok",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "telefonie.vast",
                     "nl": "Vaste telefonie (VoIP)",
                     "en": "Fixed-line (VoIP)",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
@@ -132,34 +132,34 @@
                 "nl": "Zakelijke e-mail, e-mail bij uw website, e-mail versturen vanuit software en beveiligd mailen.",
                 "en": "Business email, email with your website, sending email from software and secure email."
             },
-            "status": "ok",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "email.zakelijk",
                     "nl": "Zakelijke e-mail",
                     "en": "Business email",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "email.hosting",
                     "nl": "E-mail bij webhosting",
                     "en": "Email with web hosting",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "email.versturen",
                     "nl": "E-mail versturen vanuit software",
                     "en": "Sending email from software",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "email.beveiligd",
                     "nl": "Beveiligd mailen",
                     "en": "Secure email",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 }
             ],
@@ -203,7 +203,7 @@
                     "id": "m365.inloggen",
                     "nl": "Inloggen bij Microsoft",
                     "en": "Microsoft sign-in",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
@@ -227,13 +227,13 @@
                 "nl": "Domeinnamen registreren en verhuizen, de DNS van uw domein en SSL-certificaten.",
                 "en": "Registering and transferring domains, your domain's DNS and SSL certificates."
             },
-            "status": "ok",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "domein.basic",
                     "nl": "DNS Basic",
                     "en": "DNS Basic",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
@@ -271,27 +271,27 @@
                 "nl": "Webhosting, WordPress en het doorsturen van websites.",
                 "en": "Web hosting, WordPress and website redirects."
             },
-            "status": "ok",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "web.hosting",
                     "nl": "Webhosting",
                     "en": "Web hosting",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "web.wordpress",
                     "nl": "WordPress",
                     "en": "WordPress",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
                     "id": "web.doorsturen",
                     "nl": "Doorsturen van websites",
                     "en": "Website redirects",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 }
             ],
@@ -388,7 +388,7 @@
                     "id": "security.dnsshield",
                     "nl": "DNS Shield",
                     "en": "DNS Shield",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
@@ -476,7 +476,7 @@
                     "id": "support.telefoon",
                     "nl": "Telefonisch contact met ZETA",
                     "en": "Phone contact with ZETA",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
@@ -593,5 +593,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "7109427633358c27"
+    "inhoud": "314d5ea29a9c94a7"
 }

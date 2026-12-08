@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-08T21:50:36+00:00",
-    "kop": "ok",
-    "groepen_ok": 12,
+    "gegenereerd_op": "2026-12-08T22:01:00+00:00",
+    "kop": "maint",
+    "groepen_ok": 10,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -88,13 +88,13 @@
                 "nl": "Vaste telefonie, mobiel en bellen via Microsoft Teams. Wij gebruiken hiervoor het netwerk van KPN.",
                 "en": "Fixed-line, mobile and calling via Microsoft Teams. We use the KPN network for this."
             },
-            "status": "none",
+            "status": "maint",
             "onderdelen": [
                 {
                     "id": "telefonie.vast",
                     "nl": "Vaste telefonie (VoIP)",
                     "en": "Fixed-line (VoIP)",
-                    "status": "none",
+                    "status": "maint",
                     "bron": "auto"
                 },
                 {
@@ -119,7 +119,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopm",
             "dagen_goed": 85,
             "dagen_gemeten": 90
         },
@@ -470,13 +470,13 @@
                 "nl": "Hoe u ons bereikt. Bij een storing kan het druk zijn aan de telefoon.",
                 "en": "How to reach us. During an outage the phone lines may be busy."
             },
-            "status": "ok",
+            "status": "maint",
             "onderdelen": [
                 {
                     "id": "support.telefoon",
                     "nl": "Telefonisch contact met ZETA",
                     "en": "Phone contact with ZETA",
-                    "status": "none",
+                    "status": "maint",
                     "bron": "auto"
                 },
                 {
@@ -487,14 +487,13 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopm",
             "dagen_goed": 87,
             "dagen_gemeten": 90
         }
     ],
     "balk_start": "2026-09-10",
-    "actief": [],
-    "gepland": [
+    "actief": [
         {
             "id": "kpn-0073452987b8975066c721be8bbb3548",
             "bron": "leverancier",
@@ -522,7 +521,9 @@
             "opgelost_op": null,
             "volgende_update_op": null,
             "updates": []
-        },
+        }
+    ],
+    "gepland": [
         {
             "id": "kpn-7e2af6e03b6c13d08b133f3a85e45a39",
             "bron": "leverancier",
@@ -593,5 +594,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "b4cf20d34fcb0f73"
+    "inhoud": "500255b15754110b"
 }

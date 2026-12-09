@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-09T22:53:03+00:00",
+    "gegenereerd_op": "2026-12-09T23:01:08+00:00",
     "kop": "ok",
     "groepen_ok": 12,
     "groepen_totaal": 12,
@@ -75,7 +75,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopoo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooo",
             "dagen_goed": 84,
             "dagen_gemeten": 90
         },
@@ -119,7 +119,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoo",
             "dagen_goed": 85,
             "dagen_gemeten": 90
         },
@@ -163,7 +163,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopoooo",
             "dagen_goed": 74,
             "dagen_gemeten": 90
         },
@@ -214,7 +214,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwoo",
             "dagen_goed": 81,
             "dagen_gemeten": 90
         },
@@ -295,7 +295,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopoooooooooooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -332,7 +332,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopoo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooo",
             "dagen_goed": 84,
             "dagen_gemeten": 90
         },
@@ -369,7 +369,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppp",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppooppppppo",
             "dagen_goed": 74,
             "dagen_gemeten": 90
         },
@@ -487,12 +487,12 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoo",
             "dagen_goed": 87,
             "dagen_gemeten": 90
         }
     ],
-    "balk_start": "2026-09-11",
+    "balk_start": "2026-09-12",
     "actief": [],
     "gepland": [],
     "recent": [],
@@ -508,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "81a3a9b0c08e2d11"
+    "inhoud": "48abf52713586dab"
 }

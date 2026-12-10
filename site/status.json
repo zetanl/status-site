@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-10T13:31:03+00:00",
-    "kop": "warn",
-    "groepen_ok": 11,
+    "gegenereerd_op": "2026-12-10T13:37:27+00:00",
+    "kop": "ok",
+    "groepen_ok": 12,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -382,13 +382,13 @@
                 "nl": "Onze beveiligingsdiensten. De bescherming op uw apparaten werkt ook als deze dienst kort niet bereikbaar is.",
                 "en": "Our security services. Protection on your devices keeps working even if this service is briefly unreachable."
             },
-            "status": "warn",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "security.dnsshield",
                     "nl": "DNS Shield",
                     "en": "DNS Shield",
-                    "status": "warn",
+                    "status": "none",
                     "bron": "auto"
                 },
                 {
@@ -493,35 +493,7 @@
         }
     ],
     "balk_start": "2026-09-12",
-    "actief": [
-        {
-            "id": "lev-dnsfilter",
-            "bron": "leverancier",
-            "soort": "storing",
-            "niveau": "warn",
-            "fase": "onderzoek",
-            "titel": {
-                "nl": "Verstoring bij DNSFilter",
-                "en": "Issue at DNSFilter"
-            },
-            "merkt": {
-                "nl": "Dit ligt bij onze leverancier DNSFilter. Wij volgen het en melden het als het is opgelost.",
-                "en": "This is at our supplier DNSFilter. We are following it and will report when it is resolved."
-            },
-            "doen": {
-                "nl": "U hoeft niets te doen.",
-                "en": "You do not need to do anything."
-            },
-            "onderdelen": [
-                "security.dnsshield"
-            ],
-            "begint_op": "2026-12-10T12:54:00+00:00",
-            "eindigt_op": null,
-            "opgelost_op": null,
-            "volgende_update_op": null,
-            "updates": []
-        }
-    ],
+    "actief": [],
     "gepland": [],
     "recent": [],
     "historie": [],
@@ -536,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "8b1802262505f8e8"
+    "inhoud": "499053f7b2b063e1"
 }

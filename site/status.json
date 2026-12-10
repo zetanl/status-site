@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-10T17:57:09+00:00",
+    "gegenereerd_op": "2026-12-10T18:08:09+00:00",
     "kop": "ok",
     "groepen_ok": 12,
     "groepen_totaal": 12,
@@ -493,7 +493,35 @@
         }
     ],
     "balk_start": "2026-09-12",
-    "actief": [],
+    "actief": [
+        {
+            "id": "lev-microsoft",
+            "bron": "leverancier",
+            "soort": "storing",
+            "niveau": "warn",
+            "fase": "onderzoek",
+            "titel": {
+                "nl": "Verstoring bij Microsoft",
+                "en": "Issue at Microsoft"
+            },
+            "merkt": {
+                "nl": "Dit ligt bij onze leverancier Microsoft. Wij volgen het en melden het als het is opgelost.",
+                "en": "This is at our supplier Microsoft. We are following it and will report when it is resolved."
+            },
+            "doen": {
+                "nl": "U hoeft niets te doen.",
+                "en": "You do not need to do anything."
+            },
+            "onderdelen": [
+                "m365.outlook"
+            ],
+            "begint_op": "2026-12-10T18:08:00+00:00",
+            "eindigt_op": null,
+            "opgelost_op": null,
+            "volgende_update_op": null,
+            "updates": []
+        }
+    ],
     "gepland": [],
     "recent": [],
     "historie": [],
@@ -508,5 +536,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "499053f7b2b063e1"
+    "inhoud": "7759d9ae2a493ed2"
 }

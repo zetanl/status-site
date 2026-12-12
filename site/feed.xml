@@ -7,14 +7,7 @@
 <atom:link href="https://status.zeta.nl/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Storingen en gepland onderhoud bij ZETA</description>
 <language>nl</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:44:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:50:31 +0000</lastBuildDate>
 <ttl>5</ttl>
-<item>
-<title>Storing: Verstoring bij Microsoft</title>
-<link>https://status.zeta.nl/#actief</link>
-<guid isPermaLink="false">zeta-status-lev-microsoft-2026-12-11T11:46:00+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 11:46:00 +0000</pubDate>
-<description>Begonnen: 11 dec. 2026 12:46. Geraakt: Teams. Dit ligt bij onze leverancier Microsoft. Wij volgen het en melden het als het is opgelost.</description>
-</item>
 </channel>
 </rss>

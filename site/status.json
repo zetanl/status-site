@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-13T20:27:03+00:00",
+    "gegenereerd_op": "2026-12-13T20:28:03+00:00",
     "kop": "part",
-    "groepen_ok": 10,
+    "groepen_ok": 11,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -176,13 +176,13 @@
                 "nl": "Deze diensten draaien bij Microsoft. Wij tonen wat Microsoft meldt en wat dat voor u betekent.",
                 "en": "These services run at Microsoft. We show what Microsoft reports and what it means for you."
             },
-            "status": "warn",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "m365.outlook",
                     "nl": "Outlook en Exchange",
                     "en": "Outlook and Exchange",
-                    "status": "warn",
+                    "status": "none",
                     "bron": "leverancier"
                 },
                 {
@@ -508,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "cee761e165f366a3"
+    "inhoud": "3eae3e015d1d36ac"
 }

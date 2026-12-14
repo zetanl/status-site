@@ -7,20 +7,27 @@
 <atom:link href="https://status.zeta.nl/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Storingen en gepland onderhoud bij ZETA</description>
 <language>nl</language>
-<lastBuildDate>Mon, 14 Dec 2026 22:43:03 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:48:03 +0000</lastBuildDate>
 <ttl>5</ttl>
+<item>
+<title>Storing: Verstoring bij Microsoft</title>
+<link>https://status.zeta.nl/#actief</link>
+<guid isPermaLink="false">zeta-status-lev-microsoft-2026-12-14T22:47:00+00:00</guid>
+<pubDate>Mon, 14 Dec 2026 22:47:00 +0000</pubDate>
+<description>Begonnen: 14 dec. 2026 23:47. Geraakt: SharePoint en OneDrive. Dit ligt bij onze leverancier Microsoft. Wij volgen het en melden het als het is opgelost.</description>
+</item>
 <item>
 <title>Gepland onderhoud (16 dec. 2026 17:15 tot 17:45): Onderhoud aan het telefonieplatform van KPN</title>
 <link>https://status.zeta.nl/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-f74af2243b6c13d08b133f3a85e45a35-2026-12-16T16:15:00+00:00</guid>
-<pubDate>Mon, 14 Dec 2026 22:43:03 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 22:48:03 +0000</pubDate>
 <description>Wanneer: 16 dec. 2026 17:15 tot 17:45. Geraakt: Vaste telefonie (VoIP), Telefonisch contact met ZETA. Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.</description>
 </item>
 <item>
 <title>Gepland onderhoud (16 dec. 2026 23:00 tot 17 dec. 2026 01:00): Onderhoud aan het telefonieplatform van KPN</title>
 <link>https://status.zeta.nl/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-16d983098738d35066c721be8bbb3513-2026-12-16T22:00:00+00:00</guid>
-<pubDate>Mon, 14 Dec 2026 22:43:03 +0000</pubDate>
+<pubDate>Mon, 14 Dec 2026 22:48:03 +0000</pubDate>
 <description>Wanneer: 16 dec. 2026 23:00 tot 17 dec. 2026 01:00. Geraakt: Vaste telefonie (VoIP), Telefonisch contact met ZETA. Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.</description>
 </item>
 </channel>

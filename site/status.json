@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-14T21:34:03+00:00",
+    "gegenereerd_op": "2026-12-14T21:37:49+00:00",
     "kop": "ok",
     "groepen_ok": 12,
     "groepen_totaal": 12,
@@ -470,7 +470,7 @@
                 "nl": "Hoe u ons bereikt. Bij een storing kan het druk zijn aan de telefoon.",
                 "en": "How to reach us. During an outage the phone lines may be busy."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "support.telefoon",
@@ -483,7 +483,7 @@
                     "id": "support.tickets",
                     "nl": "Tickets en e-mail",
                     "en": "Tickets and email",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 }
             ],
@@ -537,5 +537,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "b2855202344f5a9a"
+    "inhoud": "1ab4fb1867c6f132"
 }

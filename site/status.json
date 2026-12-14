@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-14T14:17:03+00:00",
-    "kop": "ok",
-    "groepen_ok": 12,
+    "gegenereerd_op": "2026-12-14T14:25:40+00:00",
+    "kop": "part",
+    "groepen_ok": 11,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -51,13 +51,13 @@
                 "nl": "Uw internetverbinding via ZETA Glasvezel of via onze partners, en de reserveverbinding.",
                 "en": "Your internet connection via ZETA Fibre or our partners, and the backup connection."
             },
-            "status": "ok",
+            "status": "part",
             "onderdelen": [
                 {
                     "id": "internet.glasvezel",
                     "nl": "ZETA Glasvezel",
                     "en": "ZETA Fibre",
-                    "status": "ok",
+                    "status": "part",
                     "bron": "auto"
                 },
                 {
@@ -75,8 +75,8 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopooo",
-            "dagen_goed": 83,
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoop",
+            "dagen_goed": 82,
             "dagen_gemeten": 90
         },
         {
@@ -508,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "44ac096997316c9b"
+    "inhoud": "4821d02bc62b4822"
 }

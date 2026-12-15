@@ -7,7 +7,7 @@
 <atom:link href="https://status.zeta.nl/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Storingen en gepland onderhoud bij ZETA</description>
 <language>nl</language>
-<lastBuildDate>Tue, 15 Dec 2026 12:25:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:34:03 +0000</lastBuildDate>
 <ttl>5</ttl>
 <item>
 <title>Storing: Verstoring bij Microsoft</title>
@@ -20,14 +20,14 @@
 <title>Gepland onderhoud (16 dec. 2026 17:15 tot 17:45): Onderhoud aan het telefonieplatform van KPN</title>
 <link>https://status.zeta.nl/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-f74af2243b6c13d08b133f3a85e45a35-2026-12-16T16:15:00+00:00</guid>
-<pubDate>Tue, 15 Dec 2026 12:25:31 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:34:03 +0000</pubDate>
 <description>Wanneer: 16 dec. 2026 17:15 tot 17:45. Geraakt: Vaste telefonie (VoIP), Telefonisch contact met ZETA. Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.</description>
 </item>
 <item>
 <title>Gepland onderhoud (16 dec. 2026 23:00 tot 17 dec. 2026 01:00): Onderhoud aan het telefonieplatform van KPN</title>
 <link>https://status.zeta.nl/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-16d983098738d35066c721be8bbb3513-2026-12-16T22:00:00+00:00</guid>
-<pubDate>Tue, 15 Dec 2026 12:25:31 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:34:03 +0000</pubDate>
 <description>Wanneer: 16 dec. 2026 23:00 tot 17 dec. 2026 01:00. Geraakt: Vaste telefonie (VoIP), Telefonisch contact met ZETA. Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.</description>
 </item>
 </channel>

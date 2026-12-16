@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-16T22:12:03+00:00",
-    "kop": "warn",
-    "groepen_ok": 11,
+    "gegenereerd_op": "2026-12-16T22:22:03+00:00",
+    "kop": "part",
+    "groepen_ok": 10,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -345,13 +345,13 @@
                 "nl": "Back-ups van servers, Microsoft 365 en computers.",
                 "en": "Backups of servers, Microsoft 365 and computers."
             },
-            "status": "ok",
+            "status": "part",
             "onderdelen": [
                 {
                     "id": "backup.servers",
                     "nl": "Back-up van servers en VPS",
                     "en": "Server and VPS backup",
-                    "status": "ok",
+                    "status": "part",
                     "bron": "auto"
                 },
                 {
@@ -566,5 +566,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "8922b2e63be18c13"
+    "inhoud": "cd85f8d9b53008a8"
 }

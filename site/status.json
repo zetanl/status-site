@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-17T18:22:03+00:00",
-    "kop": "warn",
-    "groepen_ok": 11,
+    "gegenereerd_op": "2026-12-17T18:23:07+00:00",
+    "kop": "ok",
+    "groepen_ok": 12,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -176,7 +176,7 @@
                 "nl": "Deze diensten draaien bij Microsoft. Wij tonen wat Microsoft meldt en wat dat voor u betekent.",
                 "en": "These services run at Microsoft. We show what Microsoft reports and what it means for you."
             },
-            "status": "warn",
+            "status": "none",
             "onderdelen": [
                 {
                     "id": "m365.outlook",
@@ -196,7 +196,7 @@
                     "id": "m365.sharepoint",
                     "nl": "SharePoint en OneDrive",
                     "en": "SharePoint and OneDrive",
-                    "status": "warn",
+                    "status": "none",
                     "bron": "leverancier"
                 },
                 {
@@ -565,5 +565,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "ac51d24f85480458"
+    "inhoud": "3fe3f09daf7aefe7"
 }

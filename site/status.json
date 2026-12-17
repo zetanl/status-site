@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-17T22:55:29+00:00",
+    "gegenereerd_op": "2026-12-17T23:01:15+00:00",
     "kop": "part",
     "groepen_ok": 10,
     "groepen_totaal": 12,
@@ -75,7 +75,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooo",
             "dagen_goed": 82,
             "dagen_gemeten": 90
         },
@@ -119,7 +119,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooop",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopo",
             "dagen_goed": 84,
             "dagen_gemeten": 90
         },
@@ -163,7 +163,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopooooooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopoooooooooooo",
             "dagen_goed": 74,
             "dagen_gemeten": 90
         },
@@ -214,8 +214,8 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwww",
-            "dagen_goed": 73,
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwww",
+            "dagen_goed": 72,
             "dagen_gemeten": 90
         },
         {
@@ -295,7 +295,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopoooooooooooooooooooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooooooooooooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -332,7 +332,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopoooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooo",
             "dagen_goed": 83,
             "dagen_gemeten": 90
         },
@@ -369,8 +369,8 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppp",
-            "dagen_goed": 66,
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppooppppppppppppppp",
+            "dagen_goed": 65,
             "dagen_gemeten": 90
         },
         {
@@ -434,7 +434,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowoooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -487,12 +487,12 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooop",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopo",
             "dagen_goed": 86,
             "dagen_gemeten": 90
         }
     ],
-    "balk_start": "2026-09-19",
+    "balk_start": "2026-09-20",
     "actief": [
         {
             "id": "lev-microsoft",
@@ -536,5 +536,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "7660af71dbf97c98"
+    "inhoud": "0cdcb0a082c2be65"
 }

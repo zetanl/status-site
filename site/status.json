@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-17T13:23:03+00:00",
+    "gegenereerd_op": "2026-12-17T13:24:03+00:00",
     "kop": "warn",
     "groepen_ok": 11,
     "groepen_totaal": 12,
@@ -513,8 +513,7 @@
                 "en": "You do not need to do anything."
             },
             "onderdelen": [
-                "m365.sharepoint",
-                "m365.teams"
+                "m365.sharepoint"
             ],
             "begint_op": "2026-12-14T22:47:00+00:00",
             "eindigt_op": null,
@@ -567,5 +566,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "397650268705f228"
+    "inhoud": "6cc1130e5d069260"
 }

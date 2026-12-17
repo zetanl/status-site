@@ -7,14 +7,7 @@
 <atom:link href="https://status.zeta.nl/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Incidents and planned maintenance at ZETA</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:11:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:14:03 +0000</lastBuildDate>
 <ttl>5</ttl>
-<item>
-<title>Incident: Issue at Microsoft</title>
-<link>https://status.zeta.nl/en/#actief</link>
-<guid isPermaLink="false">zeta-status-lev-microsoft-2026-12-17T21:45:00+00:00</guid>
-<pubDate>Thu, 17 Dec 2026 21:45:00 +0000</pubDate>
-<description>Started: 17 Dec 2026 22:45. Affected: Teams. This is at our supplier Microsoft. We are following it and will report when it is resolved.</description>
-</item>
 </channel>
 </rss>

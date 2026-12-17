@@ -7,7 +7,7 @@
 <atom:link href="https://status.zeta.nl/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Incidents and planned maintenance at ZETA</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:54:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:04:03 +0000</lastBuildDate>
 <ttl>5</ttl>
 <item>
 <title>Incident: Issue at Microsoft</title>
@@ -20,7 +20,7 @@
 <title>Planned maintenance (17 Dec 2026 20:00 to 18 Dec 2026 01:30): Maintenance on the KPN telephony platform</title>
 <link>https://status.zeta.nl/en/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-f1121eaf838993503d9b4ce16daad31e-2026-12-17T19:00:00+00:00</guid>
-<pubDate>Thu, 17 Dec 2026 04:54:03 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 05:04:03 +0000</pubDate>
 <description>When: 17 Dec 2026 20:00 to 18 Dec 2026 01:30. Affected: Fixed-line (VoIP), Phone contact with ZETA, Mobile. You will probably not notice anything. A call may drop for a few minutes.</description>
 </item>
 </channel>

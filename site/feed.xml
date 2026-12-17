@@ -7,13 +7,13 @@
 <atom:link href="https://status.zeta.nl/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Storingen en gepland onderhoud bij ZETA</description>
 <language>nl</language>
-<lastBuildDate>Thu, 17 Dec 2026 20:13:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:23:03 +0000</lastBuildDate>
 <ttl>5</ttl>
 <item>
 <title>Gepland onderhoud (17 dec. 2026 23:00 tot 18 dec. 2026 02:00): Onderhoud aan het telefonieplatform van KPN</title>
 <link>https://status.zeta.nl/#gepland</link>
 <guid isPermaLink="false">zeta-status-kpn-5315f5588311db509c5b4ce16daad330-2026-12-17T22:00:00+00:00</guid>
-<pubDate>Thu, 17 Dec 2026 20:13:03 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 20:23:03 +0000</pubDate>
 <description>Wanneer: 17 dec. 2026 23:00 tot 18 dec. 2026 02:00. Geraakt: Bellen via Teams. Waarschijnlijk merkt u niets. Een gesprek kan een paar minuten wegvallen.</description>
 </item>
 </channel>

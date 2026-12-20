@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-20T22:55:15+00:00",
+    "gegenereerd_op": "2026-12-20T23:00:46+00:00",
     "kop": "ok",
     "groepen_ok": 12,
     "groepen_totaal": 12,
@@ -75,7 +75,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopooooooo",
             "dagen_goed": 82,
             "dagen_gemeten": 90
         },
@@ -119,7 +119,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopoooo",
             "dagen_goed": 84,
             "dagen_gemeten": 90
         },
@@ -163,7 +163,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopoooooooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopooooooooooooooo",
             "dagen_goed": 74,
             "dagen_gemeten": 90
         },
@@ -214,7 +214,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwwwoo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwwwooo",
             "dagen_goed": 72,
             "dagen_gemeten": 90
         },
@@ -295,7 +295,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooooooooooooooooooooooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooopoooooooooooooooooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -332,7 +332,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopoooooooooo",
             "dagen_goed": 83,
             "dagen_gemeten": 90
         },
@@ -369,7 +369,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppoo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppooo",
             "dagen_goed": 65,
             "dagen_gemeten": 90
         },
@@ -434,7 +434,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowoooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -487,12 +487,12 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopoooo",
             "dagen_goed": 86,
             "dagen_gemeten": 90
         }
     ],
-    "balk_start": "2026-09-22",
+    "balk_start": "2026-09-23",
     "actief": [],
     "gepland": [],
     "recent": [],
@@ -508,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "4be0aae9a63c658f"
+    "inhoud": "89a1d04201f5db9b"
 }

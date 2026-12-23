@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-23T12:20:40+00:00",
+    "gegenereerd_op": "2026-12-23T12:23:09+00:00",
     "kop": "warn",
     "groepen_ok": 10,
     "groepen_totaal": 12,
@@ -182,7 +182,7 @@
                     "id": "m365.outlook",
                     "nl": "Outlook en Exchange",
                     "en": "Outlook and Exchange",
-                    "status": "none",
+                    "status": "warn",
                     "bron": "leverancier"
                 },
                 {
@@ -540,6 +540,7 @@
                 "en": "You do not need to do anything."
             },
             "onderdelen": [
+                "m365.outlook",
                 "m365.sharepoint"
             ],
             "begint_op": "2026-12-23T00:40:00+00:00",
@@ -592,5 +593,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "bd4f8fb5be1d1c16"
+    "inhoud": "dac6cdb54472c5b4"
 }

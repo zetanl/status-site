@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-23T17:20:43+00:00",
+    "gegenereerd_op": "2026-12-23T17:22:15+00:00",
     "kop": "warn",
-    "groepen_ok": 10,
+    "groepen_ok": 11,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -308,7 +308,7 @@
                 "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij onze partner.",
                 "en": "VPS and servers in our data centres in Ede, and cloud servers at our partner."
             },
-            "status": "maint",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "servers.vps",
@@ -328,7 +328,7 @@
                     "id": "servers.cloud",
                     "nl": "Cloudservers bij partner",
                     "en": "Cloud servers at partner",
-                    "status": "maint",
+                    "status": "none",
                     "bron": "leverancier"
                 }
             ],
@@ -495,33 +495,6 @@
     "balk_start": "2026-09-25",
     "actief": [
         {
-            "id": "lev-upcloud",
-            "bron": "leverancier",
-            "soort": "onderhoud",
-            "niveau": "maint",
-            "fase": "gepland",
-            "titel": {
-                "nl": "Onderhoud bij UpCloud",
-                "en": "Maintenance at UpCloud"
-            },
-            "merkt": {
-                "nl": "Dit ligt bij onze leverancier UpCloud. Wij volgen het en melden het als het is opgelost.",
-                "en": "This is at our supplier UpCloud. We are following it and will report when it is resolved."
-            },
-            "doen": {
-                "nl": "U hoeft niets te doen.",
-                "en": "You do not need to do anything."
-            },
-            "onderdelen": [
-                "servers.cloud"
-            ],
-            "begint_op": "2026-12-23T09:44:00+00:00",
-            "eindigt_op": null,
-            "opgelost_op": null,
-            "volgende_update_op": null,
-            "updates": []
-        },
-        {
             "id": "lev-microsoft",
             "bron": "leverancier",
             "soort": "storing",
@@ -564,5 +537,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "b73436cb0e60bbbe"
+    "inhoud": "3195a679208049e3"
 }

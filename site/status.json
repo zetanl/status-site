@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-24T22:50:29+00:00",
+    "gegenereerd_op": "2026-12-24T23:00:45+00:00",
     "kop": "maint",
     "groepen_ok": 11,
     "groepen_totaal": 12,
@@ -75,7 +75,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopooooooooooo",
             "dagen_goed": 82,
             "dagen_gemeten": 90
         },
@@ -119,7 +119,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopooooomo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopooooomoo",
             "dagen_goed": 84,
             "dagen_gemeten": 90
         },
@@ -163,7 +163,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopoooooooooooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopooooooooooooooooooo",
             "dagen_goed": 74,
             "dagen_gemeten": 90
         },
@@ -214,7 +214,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwwwooooww",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwwwoooowwo",
             "dagen_goed": 70,
             "dagen_gemeten": 90
         },
@@ -295,7 +295,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooopooooooooooooooooooooooooooooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooopoooooooooooooooooooooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -332,7 +332,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooooomm",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooooommm",
             "dagen_goed": 83,
             "dagen_gemeten": 90
         },
@@ -369,7 +369,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppoooppp",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppooopppo",
             "dagen_goed": 62,
             "dagen_gemeten": 90
         },
@@ -434,7 +434,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowoooooooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -487,12 +487,12 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopooooomp",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopooooompo",
             "dagen_goed": 85,
             "dagen_gemeten": 90
         }
     ],
-    "balk_start": "2026-09-26",
+    "balk_start": "2026-09-27",
     "actief": [
         {
             "id": "lev-upcloud",
@@ -536,5 +536,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "345f8257fe300c28"
+    "inhoud": "b6bbf78b5c3ab36a"
 }

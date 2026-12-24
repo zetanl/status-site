@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-24T04:53:04+00:00",
+    "gegenereerd_op": "2026-12-24T04:55:35+00:00",
     "kop": "part",
     "groepen_ok": 9,
     "groepen_totaal": 12,
@@ -196,7 +196,7 @@
                     "id": "m365.sharepoint",
                     "nl": "SharePoint en OneDrive",
                     "en": "SharePoint and OneDrive",
-                    "status": "warn",
+                    "status": "none",
                     "bron": "leverancier"
                 },
                 {
@@ -540,8 +540,7 @@
                 "en": "You do not need to do anything."
             },
             "onderdelen": [
-                "m365.outlook",
-                "m365.sharepoint"
+                "m365.outlook"
             ],
             "begint_op": "2026-12-23T00:40:00+00:00",
             "eindigt_op": null,
@@ -564,5 +563,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "f1a4a4feca28ba2b"
+    "inhoud": "ba108a6337acbf47"
 }

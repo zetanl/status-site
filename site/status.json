@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-24T14:53:03+00:00",
-    "kop": "maint",
-    "groepen_ok": 11,
+    "gegenereerd_op": "2026-12-24T15:02:14+00:00",
+    "kop": "ok",
+    "groepen_ok": 12,
     "groepen_totaal": 12,
     "groepen": [
         {
@@ -308,7 +308,7 @@
                 "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij onze partner.",
                 "en": "VPS and servers in our data centres in Ede, and cloud servers at our partner."
             },
-            "status": "maint",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "servers.vps",
@@ -328,7 +328,7 @@
                     "id": "servers.cloud",
                     "nl": "Cloudservers bij partner",
                     "en": "Cloud servers at partner",
-                    "status": "maint",
+                    "status": "none",
                     "bron": "leverancier"
                 }
             ],
@@ -493,35 +493,7 @@
         }
     ],
     "balk_start": "2026-09-26",
-    "actief": [
-        {
-            "id": "lev-upcloud",
-            "bron": "leverancier",
-            "soort": "onderhoud",
-            "niveau": "maint",
-            "fase": "gepland",
-            "titel": {
-                "nl": "Onderhoud bij UpCloud",
-                "en": "Maintenance at UpCloud"
-            },
-            "merkt": {
-                "nl": "Dit ligt bij onze leverancier UpCloud. Wij volgen het en melden het als het is opgelost.",
-                "en": "This is at our supplier UpCloud. We are following it and will report when it is resolved."
-            },
-            "doen": {
-                "nl": "U hoeft niets te doen.",
-                "en": "You do not need to do anything."
-            },
-            "onderdelen": [
-                "servers.cloud"
-            ],
-            "begint_op": "2026-12-24T14:32:00+00:00",
-            "eindigt_op": null,
-            "opgelost_op": null,
-            "volgende_update_op": null,
-            "updates": []
-        }
-    ],
+    "actief": [],
     "gepland": [],
     "recent": [],
     "historie": [],
@@ -536,5 +508,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "5bcec7fab92a4dea"
+    "inhoud": "1d75ef96af887e7b"
 }

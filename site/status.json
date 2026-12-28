@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-28T18:40:53+00:00",
+    "gegenereerd_op": "2026-12-28T18:48:05+00:00",
     "kop": "part",
     "groepen_ok": 11,
     "groepen_totaal": 13,
@@ -586,35 +586,7 @@
         }
     ],
     "balk_start": "2026-09-30",
-    "actief": [
-        {
-            "id": "lev-cloudpartner",
-            "bron": "leverancier",
-            "soort": "onderhoud",
-            "niveau": "maint",
-            "fase": "gepland",
-            "titel": {
-                "nl": "Onderhoud bij een van onze cloudpartners",
-                "en": "Maintenance at one of our cloud partners"
-            },
-            "merkt": {
-                "nl": "Dit ligt bij een van onze cloudpartners. Wij volgen het en melden het als het is opgelost.",
-                "en": "This is at one of our cloud partners. We are following it and will report when it is resolved."
-            },
-            "doen": {
-                "nl": "U hoeft niets te doen.",
-                "en": "You do not need to do anything."
-            },
-            "onderdelen": [
-                "servers.cloud"
-            ],
-            "begint_op": "2026-12-24T15:08:00+00:00",
-            "eindigt_op": null,
-            "opgelost_op": null,
-            "volgende_update_op": null,
-            "updates": []
-        }
-    ],
+    "actief": [],
     "gepland": [
         {
             "id": "kpn-08ea7a643b6c13d08b133f3a85e45a69",
@@ -658,5 +630,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "92da568305435a7e"
+    "inhoud": "c7dd855d60d81d73"
 }

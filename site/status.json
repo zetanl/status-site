@@ -1,9 +1,9 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-28T08:22:03+00:00",
+    "gegenereerd_op": "2026-12-28T08:32:22+00:00",
     "kop": "part",
-    "groepen_ok": 10,
-    "groepen_totaal": 12,
+    "groepen_ok": 11,
+    "groepen_totaal": 13,
     "groepen": [
         {
             "id": "portaal",
@@ -14,27 +14,27 @@
                 "nl": "Inloggen bij ZETA, app.zeta.nl en de koppelingen voor resellers en software.",
                 "en": "Signing in to ZETA, app.zeta.nl and the integrations for resellers and software."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "portaal.app",
                     "nl": "app.zeta.nl",
                     "en": "app.zeta.nl",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "portaal.inloggen",
                     "nl": "Inloggen (ZETA ID)",
                     "en": "Sign-in (ZETA ID)",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "portaal.api",
                     "nl": "API en koppelingen",
                     "en": "API and integrations",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 }
             ],
@@ -85,16 +85,44 @@
             "en": "Telephony",
             "icoon": "fa-phone",
             "info": {
-                "nl": "Vaste telefonie, mobiel en bellen via Microsoft Teams. Wij gebruiken hiervoor het netwerk van KPN.",
-                "en": "Fixed-line, mobile and calling via Microsoft Teams. We use the KPN network for this."
+                "nl": "Bellen via de telefooncentrale van ZETA, vaste telefonie via KPN, mobiel en bellen via Microsoft Teams.",
+                "en": "Calling via the ZETA phone system, fixed-line via KPN, mobile and calling via Microsoft Teams."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
-                    "id": "telefonie.vast",
-                    "nl": "Vaste telefonie (VoIP)",
-                    "en": "Fixed-line (VoIP)",
+                    "id": "telefonie.centrale",
+                    "nl": "Telefooncentrale van ZETA",
+                    "en": "ZETA phone system",
+                    "status": "ok",
+                    "bron": "auto"
+                },
+                {
+                    "id": "telefonie.inkomend",
+                    "nl": "Gebeld worden",
+                    "en": "Incoming calls",
                     "status": "none",
+                    "bron": "auto"
+                },
+                {
+                    "id": "telefonie.uitgaand",
+                    "nl": "Bellen naar buiten",
+                    "en": "Outgoing calls",
+                    "status": "none",
+                    "bron": "auto"
+                },
+                {
+                    "id": "telefonie.alarm",
+                    "nl": "Bellen naar 112",
+                    "en": "Emergency calls (112)",
+                    "status": "none",
+                    "bron": "handmatig"
+                },
+                {
+                    "id": "telefonie.vast",
+                    "nl": "Vaste telefonie via KPN",
+                    "en": "Fixed-line via KPN",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -129,37 +157,51 @@
             "en": "Email",
             "icoon": "fa-envelope",
             "info": {
-                "nl": "Zakelijke e-mail, e-mail bij uw website, e-mail versturen vanuit software en beveiligd mailen.",
-                "en": "Business email, email with your website, sending email from software and secure email."
+                "nl": "ZETA Mail, het mailfilter, zakelijke e-mail, e-mail bij uw website, e-mail versturen vanuit software en beveiligd mailen.",
+                "en": "ZETA Mail, the email filter, business email, email with your website, sending email from software and secure email."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
+                {
+                    "id": "email.zetamail",
+                    "nl": "ZETA Mail",
+                    "en": "ZETA Mail",
+                    "status": "ok",
+                    "bron": "auto"
+                },
+                {
+                    "id": "email.ontvangen",
+                    "nl": "E-mail ontvangen (ZETA Mail en mailfilter)",
+                    "en": "Receiving email (ZETA Mail and email filter)",
+                    "status": "ok",
+                    "bron": "auto"
+                },
                 {
                     "id": "email.zakelijk",
                     "nl": "Zakelijke e-mail",
                     "en": "Business email",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "email.hosting",
                     "nl": "E-mail bij webhosting",
                     "en": "Email with web hosting",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "email.versturen",
                     "nl": "E-mail versturen vanuit software",
                     "en": "Sending email from software",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "email.beveiligd",
                     "nl": "Beveiligd mailen",
                     "en": "Secure email",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 }
             ],
@@ -176,7 +218,7 @@
                 "nl": "Deze diensten draaien bij Microsoft. Wij tonen wat Microsoft meldt en wat dat voor u betekent.",
                 "en": "These services run at Microsoft. We show what Microsoft reports and what it means for you."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "m365.outlook",
@@ -203,7 +245,7 @@
                     "id": "m365.inloggen",
                     "nl": "Inloggen bij Microsoft",
                     "en": "Microsoft sign-in",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -227,13 +269,13 @@
                 "nl": "Domeinnamen registreren en verhuizen, de DNS van uw domein en SSL-certificaten.",
                 "en": "Registering and transferring domains, your domain's DNS and SSL certificates."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "domein.basic",
                     "nl": "DNS Basic",
                     "en": "DNS Basic",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -271,27 +313,27 @@
                 "nl": "Webhosting, WordPress en het doorsturen van websites.",
                 "en": "Web hosting, WordPress and website redirects."
             },
-            "status": "none",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "web.hosting",
                     "nl": "Webhosting",
                     "en": "Web hosting",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "web.wordpress",
                     "nl": "WordPress",
                     "en": "WordPress",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
                     "id": "web.doorsturen",
                     "nl": "Doorsturen van websites",
                     "en": "Website redirects",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 }
             ],
@@ -305,8 +347,8 @@
             "en": "Servers and cloud",
             "icoon": "fa-server",
             "info": {
-                "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij onze partner.",
-                "en": "VPS and servers in our data centres in Ede, and cloud servers at our partner."
+                "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij een van onze cloudpartners.",
+                "en": "VPS and servers in our data centres in Ede, and cloud servers at one of our cloud partners."
             },
             "status": "maint",
             "onderdelen": [
@@ -326,8 +368,8 @@
                 },
                 {
                     "id": "servers.cloud",
-                    "nl": "Cloudservers bij partner",
-                    "en": "Cloud servers at partner",
+                    "nl": "Cloudservers bij een van onze cloudpartners",
+                    "en": "Cloud servers at one of our cloud partners",
                     "status": "maint",
                     "bron": "leverancier"
                 }
@@ -337,13 +379,57 @@
             "dagen_gemeten": 90
         },
         {
+            "id": "werkplek",
+            "nl": "Werkplek en samenwerken",
+            "en": "Workplace and collaboration",
+            "icoon": "fa-desktop",
+            "info": {
+                "nl": "Uw cloudwerkplek, online bestanden, samen documenten bewerken en videobellen.",
+                "en": "Your cloud workplace, online files, co-editing documents and video calls."
+            },
+            "status": "ok",
+            "onderdelen": [
+                {
+                    "id": "werkplek.inloggen",
+                    "nl": "Inloggen op uw cloudwerkplek",
+                    "en": "Signing in to your cloud workplace",
+                    "status": "ok",
+                    "bron": "auto"
+                },
+                {
+                    "id": "werkplek.bestanden",
+                    "nl": "Online bestanden (Nextcloud)",
+                    "en": "Online files (Nextcloud)",
+                    "status": "ok",
+                    "bron": "auto"
+                },
+                {
+                    "id": "werkplek.office",
+                    "nl": "Samen documenten bewerken",
+                    "en": "Co-editing documents",
+                    "status": "ok",
+                    "bron": "auto"
+                },
+                {
+                    "id": "werkplek.talk",
+                    "nl": "Videobellen (Talk)",
+                    "en": "Video calls (Talk)",
+                    "status": "ok",
+                    "bron": "auto"
+                }
+            ],
+            "balk": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnno",
+            "dagen_goed": 1,
+            "dagen_gemeten": 1
+        },
+        {
             "id": "backup",
             "nl": "Back-up",
             "en": "Backup",
             "icoon": "fa-box-archive",
             "info": {
-                "nl": "Back-ups van servers, Microsoft 365 en computers.",
-                "en": "Backups of servers, Microsoft 365 and computers."
+                "nl": "Back-ups van servers, Microsoft 365 en computers, en de opslag voor uw eigen back-up.",
+                "en": "Backups of servers, Microsoft 365 and computers, and the storage for your own backups."
             },
             "status": "part",
             "onderdelen": [
@@ -352,6 +438,13 @@
                     "nl": "Back-up van servers en VPS",
                     "en": "Server and VPS backup",
                     "status": "part",
+                    "bron": "auto"
+                },
+                {
+                    "id": "backup.opslag",
+                    "nl": "Opslag voor uw back-up (S3)",
+                    "en": "Storage for your backups (S3)",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -365,8 +458,8 @@
                     "id": "backup.computers",
                     "nl": "Back-up van computers",
                     "en": "Computer backup",
-                    "status": "none",
-                    "bron": "handmatig"
+                    "status": "ok",
+                    "bron": "auto"
                 }
             ],
             "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppooopppppbb",
@@ -388,7 +481,7 @@
                     "id": "security.dnsshield",
                     "nl": "DNS Shield",
                     "en": "DNS Shield",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -476,7 +569,7 @@
                     "id": "support.telefoon",
                     "nl": "Telefonisch contact met ZETA",
                     "en": "Phone contact with ZETA",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -495,18 +588,18 @@
     "balk_start": "2026-09-30",
     "actief": [
         {
-            "id": "lev-upcloud",
+            "id": "lev-cloudpartner",
             "bron": "leverancier",
             "soort": "onderhoud",
             "niveau": "maint",
             "fase": "gepland",
             "titel": {
-                "nl": "Onderhoud bij UpCloud",
-                "en": "Maintenance at UpCloud"
+                "nl": "Onderhoud bij een van onze cloudpartners",
+                "en": "Maintenance at one of our cloud partners"
             },
             "merkt": {
-                "nl": "Dit ligt bij onze leverancier UpCloud. Wij volgen het en melden het als het is opgelost.",
-                "en": "This is at our supplier UpCloud. We are following it and will report when it is resolved."
+                "nl": "Dit ligt bij een van onze cloudpartners. Wij volgen het en melden het als het is opgelost.",
+                "en": "This is at one of our cloud partners. We are following it and will report when it is resolved."
             },
             "doen": {
                 "nl": "U hoeft niets te doen.",
@@ -536,5 +629,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "24d4364dc6b4ec8f"
+    "inhoud": "0c46cb3ed9b1b91b"
 }

@@ -2,9 +2,14 @@
 // Statische bestanden (site/) komen uit de assets. Alles wat daar niet in staat (bv. /api/status.php, dat app.zeta.nl
 // nog leest, en oude adressen met een 301) gaat door naar de oorspronkelijke server. Een subrequest naar dezelfde
 // hostnaam slaat deze Worker over, dus dit veroorzaakt geen lus.
+import { meting } from './meting.js';
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === '/_meting') {
+      return meting(request, env);
+    }
     if (url.pathname.startsWith('/api/') || url.pathname.endsWith('.php') || url.pathname.startsWith('/rss/')) {
       return fetch(request);
     }

@@ -13,13 +13,15 @@ function gelijk(a, b) {
   return v === 0;
 }
 
-async function web(url) {
+async function web(url, detail) {
   try {
     const u = new URL(url);
     if (u.protocol !== 'https:') return null;
-    const r = await fetch(u, { redirect: 'manual', signal: AbortSignal.timeout(8000), headers: { 'User-Agent': 'ZETA-Status-buiten/1.0 (+https://status.zeta.nl)' } });
+    const r = await fetch(u.toString(), { redirect: 'manual', signal: AbortSignal.timeout(8000), headers: { 'User-Agent': 'ZETA-Status-buiten/1.0 (+https://status.zeta.nl)' } });
+    detail[url] = r.status;
     return r.status >= 200 && r.status < 400;
-  } catch {
+  } catch (e) {
+    detail[url] = String((e && e.message) || e).slice(0, 120);
     return false;
   }
 }
@@ -55,8 +57,9 @@ export async function meting(request, env) {
   if (webs.length + poorten.length > MAX) {
     return new Response('Te veel adressen', { status: 413 });
   }
-  const [w, p] = await Promise.all([Promise.all(webs.map(web)), Promise.all(poorten.map(poort))]);
-  const uit = { web: {}, poort: {}, plek: (request.cf && request.cf.colo) || null, gemeten_op: new Date().toISOString() };
+  const detail = {};
+  const [w, p] = await Promise.all([Promise.all(webs.map((x) => web(x, detail))), Promise.all(poorten.map(poort))]);
+  const uit = { web: {}, poort: {}, plek: (request.cf && request.cf.colo) || null, gemeten_op: new Date().toISOString(), detail };
   webs.forEach((x, i) => { if (w[i] !== null) uit.web[x] = w[i]; });
   poorten.forEach((x, i) => { if (p[i] !== null) uit.poort[x] = p[i]; });
   return new Response(JSON.stringify(uit), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });

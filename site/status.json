@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-29T00:48:13+00:00",
+    "gegenereerd_op": "2026-12-29T00:51:14+00:00",
     "kop": "part",
     "groepen_ok": 11,
     "groepen_totaal": 13,
@@ -94,7 +94,7 @@
                     "id": "telefonie.centrale",
                     "nl": "Telefooncentrale van ZETA",
                     "en": "ZETA phone system",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -658,5 +658,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "0cfe060b6012cfd9"
+    "inhoud": "76a3eda232fae35e"
 }

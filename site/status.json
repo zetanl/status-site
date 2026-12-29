@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-29T07:18:04+00:00",
+    "gegenereerd_op": "2026-12-29T07:19:04+00:00",
     "kop": "part",
-    "groepen_ok": 11,
+    "groepen_ok": 12,
     "groepen_totaal": 13,
     "groepen": [
         {
@@ -350,7 +350,7 @@
                 "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij een van onze cloudpartners.",
                 "en": "VPS and servers in our data centres in Ede, and cloud servers at one of our cloud partners."
             },
-            "status": "maint",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "servers.vps",
@@ -370,7 +370,7 @@
                     "id": "servers.cloud",
                     "nl": "Cloudservers bij een van onze cloudpartners",
                     "en": "Cloud servers at one of our cloud partners",
-                    "status": "maint",
+                    "status": "none",
                     "bron": "leverancier"
                 }
             ],
@@ -630,5 +630,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "2462b2f31c2b3cc1"
+    "inhoud": "d58f248f26848017"
 }

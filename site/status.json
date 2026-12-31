@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2026-12-31T22:50:38+00:00",
+    "gegenereerd_op": "2026-12-31T23:01:05+00:00",
     "kop": "part",
     "groepen_ok": 11,
     "groepen_totaal": 13,
@@ -75,7 +75,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooooooooopoooopo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooooooooopoooopoo",
             "dagen_goed": 80,
             "dagen_gemeten": 90
         },
@@ -147,7 +147,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopooooomoooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooppoooopmoooooooopooooomooooooooo",
             "dagen_goed": 84,
             "dagen_gemeten": 90
         },
@@ -205,7 +205,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopooooooooooooooooooooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooppppppopooppppppppopoooooooooooooooooooooooooo",
             "dagen_goed": 74,
             "dagen_gemeten": 90
         },
@@ -256,7 +256,7 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwwwoooowwooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooowwoooowwoooooowwwwwowwwwwwwwwoooowwoooooooo",
             "dagen_goed": 70,
             "dagen_gemeten": 90
         },
@@ -337,7 +337,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooopoooooooooooooooooooooooooooooooooooooooo",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooopooooooooooooooooooooooooooooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -374,7 +374,7 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooooommpmmmmmm",
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooooommpmmmmmmm",
             "dagen_goed": 82,
             "dagen_gemeten": 90
         },
@@ -418,9 +418,9 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnoooo",
-            "dagen_goed": 4,
-            "dagen_gemeten": 4
+            "balk": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnooooo",
+            "dagen_goed": 5,
+            "dagen_gemeten": 5
         },
         {
             "id": "backup",
@@ -462,8 +462,8 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppooopppppbbppp",
-            "dagen_goed": 55,
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooppoooppbbppoppoopppppppppppppppooopppppbbpppp",
+            "dagen_goed": 54,
             "dagen_gemeten": 90
         },
         {
@@ -527,7 +527,7 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowooooooooooooooooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooowoooooooooooooooooooooo",
             "dagen_goed": 89,
             "dagen_gemeten": 90
         },
@@ -580,12 +580,12 @@
                     "bron": "auto"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopooooompooooooo",
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooommmpooomoopmoooomoooopmoooooooopooooompoooooooo",
             "dagen_goed": 85,
             "dagen_gemeten": 90
         }
     ],
-    "balk_start": "2026-10-03",
+    "balk_start": "2026-10-04",
     "actief": [
         {
             "id": "lev-cloudpartner",
@@ -629,5 +629,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "80e6d25a258b40fa"
+    "inhoud": "0870fef3454c9369"
 }

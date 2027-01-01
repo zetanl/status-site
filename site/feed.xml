@@ -7,7 +7,14 @@
 <atom:link href="https://status.zeta.nl/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Storingen en gepland onderhoud bij ZETA</description>
 <language>nl</language>
-<lastBuildDate>Fri, 01 Jan 2027 11:38:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:44:07 +0000</lastBuildDate>
 <ttl>5</ttl>
+<item>
+<title>Onderhoud bezig (1 jan. 2027 12:44): Onderhoud bij een van onze cloudpartners</title>
+<link>https://status.zeta.nl/#actief</link>
+<guid isPermaLink="false">zeta-status-lev-cloudpartner-2027-01-01T11:44:00+00:00</guid>
+<pubDate>Fri, 01 Jan 2027 11:44:00 +0000</pubDate>
+<description>Wanneer: 1 jan. 2027 12:44. Geraakt: Cloudservers bij een van onze cloudpartners. Dit ligt bij een van onze cloudpartners. Wij volgen het en melden het als het is opgelost.</description>
+</item>
 </channel>
 </rss>

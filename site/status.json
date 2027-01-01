@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2027-01-01T14:20:34+00:00",
-    "kop": "maint",
-    "groepen_ok": 12,
+    "gegenereerd_op": "2027-01-01T14:31:26+00:00",
+    "kop": "part",
+    "groepen_ok": 11,
     "groepen_totaal": 13,
     "groepen": [
         {
@@ -51,13 +51,13 @@
                 "nl": "Uw internetverbinding via ZETA Glasvezel of via onze partners, en de reserveverbinding.",
                 "en": "Your internet connection via ZETA Fibre or our partners, and the backup connection."
             },
-            "status": "ok",
+            "status": "part",
             "onderdelen": [
                 {
                     "id": "internet.glasvezel",
                     "nl": "ZETA Glasvezel",
                     "en": "ZETA Fibre",
-                    "status": "ok",
+                    "status": "part",
                     "bron": "auto"
                 },
                 {
@@ -75,8 +75,8 @@
                     "bron": "handmatig"
                 }
             ],
-            "balk": "ooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooooooooopoooopoo",
-            "dagen_goed": 80,
+            "balk": "ooooooooooooooooooooooooooooooooooooooooooooopooooopoopoopoooopopooopoopoooooooooopoooopop",
+            "dagen_goed": 79,
             "dagen_gemeten": 90
         },
         {
@@ -350,7 +350,7 @@
                 "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij een van onze cloudpartners.",
                 "en": "VPS and servers in our data centres in Ede, and cloud servers at one of our cloud partners."
             },
-            "status": "maint",
+            "status": "part",
             "onderdelen": [
                 {
                     "id": "servers.vps",
@@ -363,7 +363,7 @@
                     "id": "servers.datacenter",
                     "nl": "Servers en datacenter",
                     "en": "Servers and data centre",
-                    "status": "ok",
+                    "status": "part",
                     "bron": "auto"
                 },
                 {
@@ -374,8 +374,8 @@
                     "bron": "leverancier"
                 }
             ],
-            "balk": "oooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooooommpmmmmmmm",
-            "dagen_goed": 82,
+            "balk": "oooooooooooooooooooooooooooooooooooooooooooooppoooopoopoopoooooopooopooooooooooommpmmmmmmp",
+            "dagen_goed": 81,
             "dagen_gemeten": 90
         },
         {
@@ -629,5 +629,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "643edd7a39cc401a"
+    "inhoud": "646142717ca1e511"
 }

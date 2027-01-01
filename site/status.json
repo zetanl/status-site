@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2027-01-01T10:52:04+00:00",
+    "gegenereerd_op": "2027-01-01T10:58:04+00:00",
     "kop": "maint",
     "groepen_ok": 12,
     "groepen_totaal": 13,
@@ -34,7 +34,7 @@
                     "id": "portaal.api",
                     "nl": "API en koppelingen",
                     "en": "API and integrations",
-                    "status": "ok",
+                    "status": "none",
                     "bron": "auto"
                 }
             ],
@@ -629,5 +629,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "65e31f34d2c16eb9"
+    "inhoud": "1447206a0d432ba3"
 }

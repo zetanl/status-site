@@ -1,8 +1,8 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2027-01-01T14:31:26+00:00",
-    "kop": "part",
-    "groepen_ok": 11,
+    "gegenereerd_op": "2027-01-01T14:38:18+00:00",
+    "kop": "maint",
+    "groepen_ok": 12,
     "groepen_totaal": 13,
     "groepen": [
         {
@@ -51,13 +51,13 @@
                 "nl": "Uw internetverbinding via ZETA Glasvezel of via onze partners, en de reserveverbinding.",
                 "en": "Your internet connection via ZETA Fibre or our partners, and the backup connection."
             },
-            "status": "part",
+            "status": "ok",
             "onderdelen": [
                 {
                     "id": "internet.glasvezel",
                     "nl": "ZETA Glasvezel",
                     "en": "ZETA Fibre",
-                    "status": "part",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -350,7 +350,7 @@
                 "nl": "VPS en servers in onze datacenters in Ede, en cloudservers bij een van onze cloudpartners.",
                 "en": "VPS and servers in our data centres in Ede, and cloud servers at one of our cloud partners."
             },
-            "status": "part",
+            "status": "maint",
             "onderdelen": [
                 {
                     "id": "servers.vps",
@@ -363,7 +363,7 @@
                     "id": "servers.datacenter",
                     "nl": "Servers en datacenter",
                     "en": "Servers and data centre",
-                    "status": "part",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -629,5 +629,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "646142717ca1e511"
+    "inhoud": "bae1b14f7cbcf2c8"
 }

@@ -1,6 +1,6 @@
 {
     "versie": 1,
-    "gegenereerd_op": "2027-01-02T14:20:42+00:00",
+    "gegenereerd_op": "2027-01-02T14:28:04+00:00",
     "kop": "maint",
     "groepen_ok": 12,
     "groepen_totaal": 13,
@@ -108,7 +108,7 @@
                     "id": "telefonie.uitgaand",
                     "nl": "Bellen naar buiten",
                     "en": "Outgoing calls",
-                    "status": "none",
+                    "status": "ok",
                     "bron": "auto"
                 },
                 {
@@ -629,5 +629,5 @@
         "api": "https://app.zeta.nl",
         "sitekey": "0x4AAAAAAGCdDARE6YlcRtTh"
     },
-    "inhoud": "2ba6c98f47de6382"
+    "inhoud": "e0ef1340dcb8ce1c"
 }
